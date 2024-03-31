@@ -13,3 +13,7 @@ Users can specify a timestamp by appending `?time=<timestamp>` to the URL in the
 ![image](https://github.com/RingoMar/timer/assets/28763332/6f09922e-0a55-4e23-a54f-9c80f3feb0f7)
 
 _Now, you can utilize this value as the starting point for your timer, enabling it to continuously count up until you decide to adjust the time._
+
+```
+https://ringomar.github.io/timer/?time=2024-03-29T22:00:33Z
+```
